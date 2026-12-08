@@ -10,7 +10,7 @@
     <rect width="1200" height="378" fill="#09090B"/>
     <rect width="1200" height="378" fill="url(#dots)"/>
     <text x="40" y="36" font-family="Fira Code, SF Mono, Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="4" fill="url(#neon)">MOST USED LANGUAGES</text>
-    <g clip-path="url(#stack)"><rect x="40.0" y="52" width="814.2" height="8" fill="#3178c6"/><rect x="854.2" y="52" width="155.3" height="8" fill="#b07219"/><rect x="1009.4" y="52" width="49.1" height="8" fill="#e34c26"/><rect x="1058.6" y="52" width="32.0" height="8" fill="#8b8b8b"/><rect x="1090.5" y="52" width="27.1" height="8" fill="#f1e05a"/><rect x="1117.6" y="52" width="25.2" height="8" fill="#3572A5"/><rect x="1142.8" y="52" width="17.2" height="8" fill="#8b8b8b"/></g>
+    <g clip-path="url(#stack)"><rect x="40.0" y="52" width="812.4" height="8" fill="#3178c6"/><rect x="852.4" y="52" width="154.8" height="8" fill="#b07219"/><rect x="1007.2" y="52" width="49.0" height="8" fill="#e34c26"/><rect x="1056.1" y="52" width="31.9" height="8" fill="#8b8b8b"/><rect x="1088.0" y="52" width="27.0" height="8" fill="#f1e05a"/><rect x="1115.0" y="52" width="25.1" height="8" fill="#3572A5"/><rect x="1140.1" y="52" width="19.9" height="8" fill="#8b8b8b"/></g>
     
   <g>
     <circle cx="48" cy="102" r="6" fill="#3178c6" filter="url(#glow)"/>
@@ -23,20 +23,20 @@
       <animate attributeName="x" values="250;970.0;250" dur="3.0s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0;0.8;0" dur="3.0s" repeatCount="indefinite"/>
     </rect>
-    <text x="1034" y="108" font-family="Fira Code, SF Mono, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#3178c6">72.7%</text>
+    <text x="1034" y="108" font-family="Fira Code, SF Mono, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#3178c6">72.5%</text>
   </g>
   <g>
     <circle cx="48" cy="138" r="6" fill="#b07219" filter="url(#glow)"/>
     <text x="68" y="143" font-family="Fira Code, SF Mono, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#FAFAFA">Java</text>
     <rect x="250" y="131" width="760" height="14" rx="7" fill="#ffffff" fill-opacity="0.06"/>
-    <rect x="250" y="131" width="145.0" height="14" rx="7" fill="#b07219" filter="url(#glow)">
-      <animate attributeName="width" from="0" to="145.0" dur="1.1s" begin="0.12s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+    <rect x="250" y="131" width="144.8" height="14" rx="7" fill="#b07219" filter="url(#glow)">
+      <animate attributeName="width" from="0" to="144.8" dur="1.1s" begin="0.12s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
     </rect>
     <rect x="250" y="131" width="40" height="14" rx="7" fill="#ffffff" fill-opacity="0.35">
-      <animate attributeName="x" values="250;355.0;250" dur="3.3s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="250;354.8;250" dur="3.3s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0;0.8;0" dur="3.3s" repeatCount="indefinite"/>
     </rect>
-    <text x="1034" y="144" font-family="Fira Code, SF Mono, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#b07219">13.9%</text>
+    <text x="1034" y="144" font-family="Fira Code, SF Mono, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#b07219">13.8%</text>
   </g>
   <g>
     <circle cx="48" cy="174" r="6" fill="#e34c26" filter="url(#glow)"/>
@@ -62,7 +62,7 @@
       <animate attributeName="x" values="250;239.8;250" dur="3.9s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0;0.8;0" dur="3.9s" repeatCount="indefinite"/>
     </rect>
-    <text x="1034" y="216" font-family="Fira Code, SF Mono, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#8b8b8b">2.9%</text>
+    <text x="1034" y="216" font-family="Fira Code, SF Mono, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#8b8b8b">2.8%</text>
   </g>
   <g>
     <circle cx="48" cy="246" r="6" fill="#f1e05a" filter="url(#glow)"/>
@@ -94,14 +94,14 @@
     <circle cx="48" cy="318" r="6" fill="#8b8b8b" filter="url(#glow)"/>
     <text x="68" y="323" font-family="Fira Code, SF Mono, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#FAFAFA">Other</text>
     <rect x="250" y="311" width="760" height="14" rx="7" fill="#ffffff" fill-opacity="0.06"/>
-    <rect x="250" y="311" width="16.1" height="14" rx="7" fill="#8b8b8b" filter="url(#glow)">
-      <animate attributeName="width" from="0" to="16.1" dur="1.1s" begin="0.72s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+    <rect x="250" y="311" width="18.6" height="14" rx="7" fill="#8b8b8b" filter="url(#glow)">
+      <animate attributeName="width" from="0" to="18.6" dur="1.1s" begin="0.72s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
     </rect>
     <rect x="250" y="311" width="40" height="14" rx="7" fill="#ffffff" fill-opacity="0.35">
-      <animate attributeName="x" values="250;226.1;250" dur="4.8s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="250;228.6;250" dur="4.8s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0;0.8;0" dur="4.8s" repeatCount="indefinite"/>
     </rect>
-    <text x="1034" y="324" font-family="Fira Code, SF Mono, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#8b8b8b">1.5%</text>
+    <text x="1034" y="324" font-family="Fira Code, SF Mono, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#8b8b8b">1.8%</text>
   </g>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="377" rx="24" fill="none" stroke="#fff" stroke-opacity="0.1"/>
